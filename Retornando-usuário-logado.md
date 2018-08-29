@@ -18,4 +18,4 @@ Authorization Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImp0aSI6ImZiY2QzMGZiYWR
 
 Exemplo no [Postman](https://www.getpostman.com/)
 
-![Exemplo postman](https://lh5.googleusercontent.com/gR9zb0U2dypXYcRpvHtP2d6JuFPiyGmZjj8V2yRJ_nonXfbehYUyI6S8POruXDeJ8eblTuJYyBJg_zKjTwHA=w1919-h950-rw)
+![Exemplo postman](https://lh4.googleusercontent.com/iAHHESG4y-cDEwyQC3m6WKbgZix5lznYLfiF5hA4LYroL28qwL4RMDVAxTGYDzQdp0nyBELhtbg15g=w1919-h950-rw)
