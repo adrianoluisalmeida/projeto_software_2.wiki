@@ -2,7 +2,7 @@
 
 _Esse endpoint não necessita de autenticação prévia na API._
 
-**POST **_localhost:8000/api/users_
+**POST ** _localhost:8000/api/users_
 
 ```json
 {
