@@ -17,7 +17,7 @@ Opcional:
 ```json
 {
     ...
-    "roles": [1,2]
+    "role": [1,2]
 }
 ```
 Se role não for setado, o grupo será (user id = 2)
