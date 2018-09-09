@@ -10,5 +10,29 @@ Authorization Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImp0aSI6ImZiY2QzMGZiYWR
 
 **Exemplo de retorno**
 ```json
-[{"id":1,"uf":"RS","name":"Rio Grande do Sul","cities":[{"id":1,"name":"Santa Maria","state_id":1},{"id":2,"name":"Restinga Seca","state_id":1}]},{"id":2,"uf":"SC","name":"Santa Catarina","cities":[]}]
+[
+    {
+        "id": 1,
+        "uf": "RS",
+        "name": "Rio Grande do Sul",
+        "cities": [
+            {
+                "id": 1,
+                "name": "Santa Maria",
+                "state_id": 1
+            },
+            {
+                "id": 2,
+                "name": "Restinga Seca",
+                "state_id": 1
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "uf": "SC",
+        "name": "Santa Catarina",
+        "cities": []
+    }
+]
 ```
