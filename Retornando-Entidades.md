@@ -14,7 +14,30 @@ Authorization Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImp0aSI6ImZiY2QzMGZiYWR
 
 **Exemplo de retorno**
 ```json
-[{"id":1,"name":"Prefeitura de Santa Maria","phone":"51999760993","email":"prefeitura@santamaria.com.br","street":"rst 287","number":"883","complement":"sala comercial 311","city_id":1,"created_at":"2018-09-09 23:18:21","updated_at":"2018-09-09 23:18:21","city":{"id":1,"name":"Santa Maria","state_id":1,"state":{"id":1,"uf":"RS","name":"Rio Grande do Sul"}}}]
+[
+    {
+        "id": 1,
+        "name": "Prefeitura de Santa Maria",
+        "phone": "51999760993",
+        "email": "prefeitura@santamaria.com.br",
+        "street": "rst 287",
+        "number": "883",
+        "complement": "sala comercial 311",
+        "city_id": 1,
+        "created_at": "2018-09-09 23:18:21",
+        "updated_at": "2018-09-09 23:18:21",
+        "city": {
+            "id": 1,
+            "name": "Santa Maria",
+            "state_id": 1,
+            "state": {
+                "id": 1,
+                "uf": "RS",
+                "name": "Rio Grande do Sul"
+            }
+        }
+    }
+]
 ```
 
 ***
