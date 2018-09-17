@@ -13,21 +13,29 @@ Authorization Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImp0aSI6ImZiY2QzMGZiYWR
     {
         "id": 1,
         "name": "Iluminação",
+        "description": null,
+        "icon": "bulb",
         "status": 1
     },
     {
         "id": 2,
         "name": "Saúde",
+        "description": null,
+        "icon": null,
         "status": 1
     },
     {
         "id": 3,
         "name": "Vias Urbanas",
+        "description": null,
+        "icon": null,
         "status": 1
     },
     {
         "id": 4,
         "name": "Vias Rurais",
+        "description": null,
+        "icon": null,
         "status": 1
     }
 ]
