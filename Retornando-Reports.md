@@ -1,7 +1,8 @@
 Retorna todas as solicitações e reportes realizados no aplicativo
 
 **GET**
-_localhost:8000/api/reports_
+_localhost:8000/api/reports_ (Retorna todas)
+
 
 _Parâmetros de HEADER da requisição_
 ```js
