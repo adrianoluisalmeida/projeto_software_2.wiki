@@ -1,9 +1,9 @@
 Retorna todas as solicitações e reportes realizados no aplicativo
 
 **GET**
-_localhost:8000/api/reports_ (Retorna todas)
-_localhost:8000/api/reports/{id}_ (Apenas uma, de acordo com o ID)
-_localhost:8000/api/reports/entity/{id}_ (Todas da entidade correspondente ao ID passado)
+_localhost:8000/api/reports_ (Retorna todas)   
+_localhost:8000/api/reports/{id}_ (Apenas uma, de acordo com o ID)   
+_localhost:8000/api/reports/entity/{id}_ (Todas da entidade correspondente ao ID passado)   
 
 _Parâmetros de HEADER da requisição_
 ```js
