@@ -4,6 +4,7 @@ Retorna notificações
 _localhost:8000/api/notifications/{notification_id}_ **(Retorna uma notificação especifica)**   
 **GET** _localhost:8000/api/notifications/user/all_ **(Retorna as notificações do usuario logado)**    
 **GET** _localhost:8000/api/notifications/user/status/0_ **(param 0 - retorna total de notificações não vistas / param 1 - retorna total de notificações visualizadas )**
+**PUT** _localhost:8000/api/notifications/{id}_  Alteração do status da notificação 
 
 _Parâmetros de HEADER da requisição_
 ```js
@@ -44,3 +45,16 @@ Authorization Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImp0aSI6ImZiY2QzMGZiYWR
 ```
 
 ***
+
+**Exemplo de alterção de status da notificação**
+```json
+{
+    "status": true
+}
+```
+
+RETORNO
+
+```json
+true
+```
