@@ -50,15 +50,15 @@ POST DADOS NECESSÁRIOS
 
 ***
 
-**Exemplo de alterção de status da notificação**
+**Retorno de cadastro**
 ```json
 {
-    "status": true
+    "subject": "teste",
+    "content": "teste conteudo",
+    "entity_id": 1,
+    "user_id": 1,
+    "updated_at": "2018-11-05 03:09:13",
+    "created_at": "2018-11-05 03:09:13",
+    "id": 2
 }
-```
-
-RETORNO
-
-```json
-true
 ```
