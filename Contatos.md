@@ -3,7 +3,7 @@ Envio de contatos para a entidade
 **GET**
 _localhost:8000/api/contacts/{contact_id}_ **(Retorna um contato especifico)**   
 **GET** _localhost:8000/api/contacts/user/all_ **(Retorna os contatos do usuario logado)**    
-**POST** _localhost:8000/api/contacts/{id}_  Envio de um contato
+**POST** _localhost:8000/api/contacts_  Envio de um contato
 
 _Parâmetros de HEADER da requisição_
 ```js
