@@ -17,25 +17,142 @@ Authorization Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImp0aSI6ImZiY2QzMGZiYWR
 ```json
 [
     {
-        "id": 1,
+        "id": 3,
         "subject": "teste",
         "content": "teste conteudo",
         "user_id": 1,
         "entity_id": 1,
-        "created_at": "2018-11-05 03:04:36",
-        "updated_at": "2018-11-05 03:04:36"
+        "created_at": "2018-11-11 00:55:50",
+        "updated_at": "2018-11-11 00:55:50",
+        "answers": [
+            {
+                "id": 1,
+                "subject": "Resposta - teste",
+                "content": "testet",
+                "user_id": 1,
+                "contact_id": 3,
+                "created_at": "2018-11-11 01:45:42",
+                "updated_at": "2018-11-11 01:45:42",
+                "user": {
+                    "id": 1,
+                    "name": "Admin",
+                    "email": "admin@gmail.com",
+                    "created_at": "2018-11-11 00:34:00",
+                    "updated_at": "2018-11-11 00:34:00",
+                    "token_firebase": null
+                }
+            },
+            {
+                "id": 3,
+                "subject": "Resposta - teste",
+                "content": "testet",
+                "user_id": 1,
+                "contact_id": 3,
+                "created_at": "2018-11-11 01:46:03",
+                "updated_at": "2018-11-11 01:46:03",
+                "user": {
+                    "id": 1,
+                    "name": "Admin",
+                    "email": "admin@gmail.com",
+                    "created_at": "2018-11-11 00:34:00",
+                    "updated_at": "2018-11-11 00:34:00",
+                    "token_firebase": null
+                }
+            },
+            {
+                "id": 5,
+                "subject": "Resposta - teste",
+                "content": "tes222",
+                "user_id": 1,
+                "contact_id": 3,
+                "created_at": "2018-11-11 01:46:42",
+                "updated_at": "2018-11-11 01:46:42",
+                "user": {
+                    "id": 1,
+                    "name": "Admin",
+                    "email": "admin@gmail.com",
+                    "created_at": "2018-11-11 00:34:00",
+                    "updated_at": "2018-11-11 00:34:00",
+                    "token_firebase": null
+                }
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "subject": "teste",
+        "content": "teste conteudo",
+        "user_id": 1,
+        "entity_id": 1,
+        "created_at": "2018-11-11 02:15:50",
+        "updated_at": "2018-11-11 02:15:50",
+        "answers": []
     }
 ]
 ```
 ```json
 {
-    "id": 1,
+    "id": 3,
     "subject": "teste",
     "content": "teste conteudo",
     "user_id": 1,
     "entity_id": 1,
-    "created_at": "2018-11-05 03:04:36",
-    "updated_at": "2018-11-05 03:04:36"
+    "created_at": "2018-11-11 00:55:50",
+    "updated_at": "2018-11-11 00:55:50",
+    "answers": [
+        {
+            "id": 1,
+            "subject": "Resposta - teste",
+            "content": "testet",
+            "user_id": 1,
+            "contact_id": 3,
+            "created_at": "2018-11-11 01:45:42",
+            "updated_at": "2018-11-11 01:45:42",
+            "user": {
+                "id": 1,
+                "name": "Admin",
+                "email": "admin@gmail.com",
+                "created_at": "2018-11-11 00:34:00",
+                "updated_at": "2018-11-11 00:34:00",
+                "token_firebase": null
+            }
+        },
+        {
+            "id": 3,
+            "subject": "Resposta - teste",
+            "content": "testet",
+            "user_id": 1,
+            "contact_id": 3,
+            "created_at": "2018-11-11 01:46:03",
+            "updated_at": "2018-11-11 01:46:03",
+            "user": {
+                "id": 1,
+                "name": "Admin",
+                "email": "admin@gmail.com",
+                "created_at": "2018-11-11 00:34:00",
+                "updated_at": "2018-11-11 00:34:00",
+                "token_firebase": null
+            }
+        },
+       
+        {
+            "id": 9,
+            "subject": "Resposta - teste",
+            "content": "testeee",
+            "user_id": 1,
+            "contact_id": 3,
+            "created_at": "2018-11-11 02:09:10",
+            "updated_at": "2018-11-11 02:09:10",
+            "user": {
+                "id": 1,
+                "name": "Admin",
+                "email": "admin@gmail.com",
+                "created_at": "2018-11-11 00:34:00",
+                "updated_at": "2018-11-11 00:34:00",
+                "token_firebase": null
+            }
+        }
+    ]
 }
 ```    
 POST DADOS NECESSÁRIOS
